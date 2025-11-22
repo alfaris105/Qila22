@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Buat Website - botzmarket</title>
+  <meta name="viewport" content="width=device-width, initial-scale=0.55, maximum-scale=0.55, user-scalable=no">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://files.catbox.moe/5okfkp.jpeg">
+  
+  <!-- Meta Tags untuk Social Media Preview -->
+  <meta property="og:title" content="Buat Website - botzmarket">
+  <meta property="og:description" content="Buat website otomatis dengan mudah dan gratis">
+  <meta property="og:image" content="https://files.catbox.moe/n5laf7.jpg">
+  <meta property="og:url" content="https://RAAFI.vercel.app">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://files.catbox.moe/5okfkp.jpeg">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Video Background -->
+  <video id="video-bg" autoplay muted loop>
+    <source src="https://files.catbox.moe/q4lncw.mp4" type="video/mp4">
+    Browser Anda tidak mendukung video HTML5.
+  </video>
+  
+  <!-- Overlay untuk meningkatkan keterbacaan -->
+  <div class="overlay"></div>
+
+  <!-- Tombol Sound Control Kecil -->
+  <button class="sound-control" id="soundToggle">🔇</button>
+
+  <div class="container">
+    <!-- Profile Section -->
+    <div class="profile-section">
+      <img src="https://files.catbox.moe/5okfkp.jpeg" alt="Website Profile" class="profile-pic">
+      <h1 class="website-name">RAAFI</h1>
+    </div>
+
+    <h2>🚀 Buat Website Otomatis</h2>
+
+    <form id="deployForm">
+      <label>Nama Website</label>
+      <input type="text" id="siteName" placeholder="contoh: mykerenweb" required>
+      <div class="error-message" id="domainError"></div>
+
+      <label>Upload File HTML</label>
+      <input type="file" id="htmlFile" accept=".html" required>
+      <div class="error-message" id="fileError"></div>
+
+      <button type="submit" id="submitBtn">Buat Sekarang</button>
+    </form>
+
+    <div id="result"></div>
+
+    <!-- Social Media Links -->
+    <div class="social-links">
+      <a href="https://github.com/botzmarket598" target="_blank" class="social-link github">GitHub</a>
+      <a href="https://www.tiktok.com/@botzmarket95" target="_blank" class="social-link tiktok">TikTok</a>
+      <a href="https://whatsapp.com/channel/0029VbBMj4mHrDZm0PufQ50x" target="_blank" class="social-link whatsapp">WhatsApp</a>
+      <a href="https://t.me/botzmarket95" target="_blank" class="social-link telegram">Telegram</a>
+    </div>
+
+    <div class="footer">
+      <h4>📌 Syarat & Ketentuan</h4>
+      <ul>
+        <li>File wajib bernama <strong>index.html</strong>.</li>
+        <li>Tidak boleh mengandung konten ilegal atau phishing.</li>
+        <li>Website akan bersifat publik & gratis.</li>
+      </ul>
+      <div class="created-by">🌐 Create by <strong>botzmarket</strong></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
